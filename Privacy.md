@@ -10,4 +10,4 @@ InspeQtR does not collect, store on a server, or share your personal data.
 
 If this policy changes, the new version will be published here with a new date.
 
-Questions: open an [issue](https://github.com/Homunculus84/inspeqtr-docs/issues).
+Questions: simoneguerra@ekalia.com, or open an [issue](https://github.com/Homunculus84/inspeqtr-docs/issues) for bug reports.
