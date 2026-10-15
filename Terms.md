@@ -1,4 +1,4 @@
-*Last updated: 14 October 2026*
+*Last updated: 15 October 2026*
 
 By using InspeQtR you agree to these terms.
 

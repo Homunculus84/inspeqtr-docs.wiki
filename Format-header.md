@@ -7,6 +7,7 @@ InspeQtR recognises formats such as tables (CSV), JSON and Markdown automaticall
 
 `<format>` is one of `json`, `html`, `xml`, `svg`, `csv`, `markdown`, `sql`, `text`, or the name of a programming or markup language (for example `python`, `js`, `css` or `toml`), which shows the content as highlighted code.
 
+- Headers are read once the one-time purchase is active.
 - The header line is not shown as part of the content, and is not saved or copied with it.
 - A first line with any other name (a URL, WiFi, an unknown word) is not a header and stays part of the text. A real script line such as `#!/bin/sh` is never a header.
 - If the content cannot be read as that format, you still get its code and raw views.
